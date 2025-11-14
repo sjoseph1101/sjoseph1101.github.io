@@ -43,11 +43,6 @@ body {
     margin: 0;
 }
 
-.main-container {
-    /* display: flex;
-    flex-direction: column;
-    align-items: center; */
-}
 
 .instructions {
     display: flex;
@@ -68,25 +63,30 @@ body {
 }
 
 .blurbox1 {
-    padding: 50px 100px;
-    color: rgb(51, 57, 53);
+    padding: 10px 50px;
+    color: black;
     text-align: center;
+    font-size: large;
+    font-family: "Orbitron", sans-serif;
 }
 
 .blurbox2 {
     padding: 50px 100px;
     margin-bottom: 400px;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
 }
 
 /* -----------------------Form------------------- */
 
 .question {
-    color: rgb(157, 157, 157);
+    /* color: rgb(157, 157, 157); */
+    color: black;
     border-radius: 10px;
     padding: 10px 10px 10px 10px;
     width: 350px;
     border: 3px solid #907A48ff;
-    background: #b8d8e6;
+    background: #b8d8e64e;
 }
 
 .question:focus {
@@ -96,30 +96,45 @@ body {
 .input-question {
     flex-direction: column;
     align-items: center;
+    color: rgb(68, 67, 67);
 }
 
-.submitQ {
+.returnText {
+    padding: 20px;
+    text-align: center;
+    font-size: x-large;
+    font-weight: 700;
+}
+
+
+
+
+
+/* ----------------------------Button-------------------------- */
+.button2 {
     background-color: #907A48ff;
     color: rgb(51, 57, 53);
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    padding: 15px 32px;
+    padding: 15px 25px;
     text-align: center;
-    font-size: 20px;
+    font-size: 15px;
     font-family: "Uncial Antiqua", sans-serif;
     margin: 10px;
     box-shadow: 0 8px 16px 0 rgba(32, 44, 60, 0.6);
 
 }
 
-.submitQ:hover {
+.button2:hover {
     color: #5CC0EB;
 }
 
-.submitQ:active {
+.button2:active {
     transform: translateY(4px);
 }
+
+
 
 /* ------------------------Footer------------------ */
 

@@ -18,18 +18,23 @@
         </a>
     </header>
 
-    <div id="js"></div>
-
     <main class="main-container">
         <section class="instructions">
             <div class="blurbox1">
-                <p>Type a yes or no question in the box below.</p>
+                <p>Ask CyberSeer any question that can be answered with a 'yes' or 'no'; <br>
+                    then click the 'Ask Cyberseer' button to get your answer.
+                </p>
             </div>
             <div class="blurbox2">
+
                 <form class="input-question">
-                    <input type="text" value="Type your question here" class="question"><br>
-                    <input type="submit" value="Ask CyberSeer" class="submitQ">
+                    Type your question in the box below: <br>
+                    <input type="text" class="question"><br>
+                    <!-- <input type="submit" value="Ask CyberSeer" class="submitQ"> -->
                 </form>
+
+                <button onclick="response()" class="button2">Ask CyberSeer</button>
+                <p id="return" class="returnText"></p>
             </div>
 
         </section>

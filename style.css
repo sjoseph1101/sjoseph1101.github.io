@@ -39,7 +39,6 @@ body {
   background-attachment: fixed;
   background-position: center center;
   margin: 0;
-  /* transform: scaleX(-1); */
 }
 
 
@@ -48,14 +47,24 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  /* border: 5px solid hotpink; */
 
 }
 
 .opening {
-  color: rgb(51, 57, 53);
+  color: rgb(39, 46, 41);
   text-align: center;
+}
 
+h2.a {
+  text-decoration: underline overline #907A48ff;
+  font-family: "Orbitron", sans-serif;
+}
+
+.intro {
+  text-align: left;
+  line-height: 1.8;
+  font-size: medium;
+  font-family: "Orbitron", sans-serif;
 }
 
 .blurbox {
@@ -66,9 +75,7 @@ body {
   margin: 50px;
   font-weight: bold;
   border-radius: 15px;
-  /* width: 40%; */
   height: 350px;
-  /* border: 5px solid lime; */
 }
 
 button {
@@ -99,12 +106,10 @@ button:active {
   width: 40%;
   height: 300px;
   margin: 50px;
-  /* border: 5px solid yellow; */
 }
 
 .foot {
   background: #697C5Eff;
-  /* box-sizing: border-box; */
   margin: 0;
   height: 45px;
   padding-top: 15px;
@@ -116,11 +121,7 @@ button:active {
 }
 
 
-/* .header-name {
-    font-family: "Chelsea Market";
-    font-weight: 400;
-    font-style: normal;
-} */
+
 
 /* .iceberg-regular {
   font-family: "Iceberg", sans-serif;
